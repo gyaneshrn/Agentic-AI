@@ -17,5 +17,3 @@ if __name__ == "__main__":
     summary = rag_search.search_and_summarize(query, top_k=3)
     print("Summary:", summary)
 
-    print(chunkvectors)
-
